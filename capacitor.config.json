@@ -1,0 +1,8 @@
+{
+  "appId": "com.mergifystudios.probietaskbook",
+  "appName": "Probie Task Book",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
