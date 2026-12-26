@@ -228,7 +228,7 @@ ul.ticks li.no{color:var(--muted)}
     <div class="hero">
       <div class="kick">Probationary firefighter task book</div>
       <h1>The paper task book, without the paper.</h1>
-      <p>Work through the standard Firefighter I &amp; II skill categories, check skills off as you perform them, and — with Pro — collect your evaluator's sign-off with date and initials, right on the skill.</p>
+      <p>Work through the standard Firefighter I &amp; II skill categories, check skills off as you perform them, and collect your evaluator's sign-off with date and initials, right on the skill.</p>
       <div class="rowline">
         <div class="ring" aria-hidden="true">
           <svg viewBox="0 0 118 118"><circle cx="59" cy="59" r="50" fill="none" style="stroke:var(--surface-3)" stroke-width="11"/><circle id="ring-arc" cx="59" cy="59" r="50" fill="none" style="stroke:var(--accent)" stroke-width="11" stroke-linecap="round" stroke-dasharray="314.2" stroke-dashoffset="314.2" transform="rotate(-90 59 59)"/></svg>
@@ -244,16 +244,16 @@ ul.ticks li.no{color:var(--muted)}
     </div>
 
     <div class="card">
-      <h3>Free vs Pro — the honest version</h3>
-      <p class="price-line">$0.99 <small>· ONE TIME · PRO UNLOCK</small></p>
+      <h3>Everything is included — the honest version</h3>
+      <p class="price-line">$0.99 <small>· PAID AT DOWNLOAD · EVERYTHING INCLUDED</small></p>
       <ul class="ticks">
-        <li><b>FREE, FOREVER:</b> the full standard task book — every category and skill, check-offs, and progress by category. No cap on checking skills off.</li>
-        <li><b>PRO:</b> evaluator sign-offs with date &amp; initials on every skill.</li>
-        <li><b>PRO:</b> your own custom tasks and custom categories.</li>
-        <li><b>PRO:</b> a clean PDF of the whole book for your training officer.</li>
+        <li><b>INCLUDED:</b> the full standard task book — every category and skill, check-offs, and progress by category. No cap on checking skills off.</li>
+        <li><b>INCLUDED:</b> evaluator sign-offs with date &amp; initials on every skill.</li>
+        <li><b>INCLUDED:</b> your own custom tasks and custom categories.</li>
+        <li><b>INCLUDED:</b> a clean PDF of the whole book for your training officer.</li>
         <li class="no"><b>NEVER:</b> no subscription, no ads, no account, no internet permission. Everything stays on this phone.</li>
       </ul>
-      <button class="btn block" data-act="goto-pro" style="margin-top:12px">See Pro</button>
+      <button class="btn block" data-act="goto-pro" style="margin-top:12px">See what's included</button>
     </div>
 
     <div class="card">
@@ -261,10 +261,10 @@ ul.ticks li.no{color:var(--muted)}
       <ol class="steps">
         <li><b>Open the book.</b> Nine standard categories cover the skills a probie is expected to show — PPE &amp; SCBA, hose, ladders, search, EMS assists and more.</li>
         <li><b>Do the skill on the drill ground.</b> Then tap the checkbox so the book matches reality.</li>
-        <li><b>Get it signed (Pro).</b> Hand the phone to your evaluator — they add their name or initials and the date, right on the skill.</li>
+        <li><b>Get it signed.</b> Hand the phone to your evaluator — they add their name or initials and the date, right on the skill.</li>
         <li><b>Watch the categories fill.</b> The Progress screen shows exactly what is left in each category.</li>
-        <li><b>Make it yours (Pro).</b> Add your department's own tasks and categories alongside the standard book.</li>
-        <li><b>Hand it over (Pro).</b> Export a PDF of the finished book for your training officer.</li>
+        <li><b>Make it yours.</b> Add your department's own tasks and categories alongside the standard book.</li>
+        <li><b>Hand it over.</b> Export a PDF of the finished book for your training officer.</li>
       </ol>
     </div>
 
@@ -282,8 +282,8 @@ ul.ticks li.no{color:var(--muted)}
       <div class="bt"><b>Task Book</b><span id="book-sub">Standard categories</span></div>
     </div>
     <div id="catlist"></div>
-    <button class="btn block" data-act="cat-add" style="margin-top:4px">+ Add a custom category <span class="pill" style="margin-left:6px">PRO</span></button>
-    <p style="color:var(--muted); font-size:13px; margin:12px 2px 0">The standard book is free, forever. Custom categories are a Pro feature.</p>
+    <button class="btn block" data-act="cat-add" style="margin-top:4px">+ Add a custom category</button>
+    <p style="color:var(--muted); font-size:13px; margin:12px 2px 0">The full standard book is included. Add your own custom categories alongside it.</p>
   </section>
 
   <!-- ================= CATEGORY DETAIL ================= -->
@@ -293,7 +293,7 @@ ul.ticks li.no{color:var(--muted)}
     <p id="cat-sub" style="color:var(--muted); margin:0 0 12px; font-size:14px"></p>
     <div class="bar" style="margin-bottom:16px"><i id="cat-bar" style="width:0%"></i></div>
     <div id="skillist"></div>
-    <button class="btn block" data-act="task-add" style="margin-top:14px">+ Add a task to this category <span class="pill" style="margin-left:6px">PRO</span></button>
+    <button class="btn block" data-act="task-add" style="margin-top:14px">+ Add a task to this category</button>
     <div id="cat-danger"></div>
   </section>
 
@@ -314,7 +314,7 @@ ul.ticks li.no{color:var(--muted)}
     <div class="card">
       <h3>For your training officer</h3>
       <p>Export the whole book — every category, every skill, check-offs and sign-offs with dates and initials — as a clean PDF you can hand over or print.</p>
-      <button class="btn primary block" data-act="export-pdf">Export PDF <span class="pill" style="margin-left:6px; background:rgba(0,0,0,.18); color:inherit">PRO</span></button>
+      <button class="btn primary block" data-act="export-pdf">Export PDF</button>
       <p id="pdf-status" class="status-line"></p>
     </div>
   </section>
@@ -334,9 +334,9 @@ ul.ticks li.no{color:var(--muted)}
 
     <div class="card">
       <div class="kv"><span>Version</span><b>Probie Task Book</b></div>
-      <div class="kv"><span>Your plan</span><b id="more-plan">Free</b></div>
-      <div class="kv"><span>Pro state</span><b id="more-prostate">—</b></div>
-      <button class="btn block" data-act="goto-pro" style="margin-top:12px">Pro &amp; unlocking</button>
+      <div class="kv"><span>Edition</span><b id="more-plan">Full edition</b></div>
+      <div class="kv"><span>Features</span><b id="more-prostate">Everything included</b></div>
+      <button class="btn block" data-act="goto-pro" style="margin-top:12px">What's included</button>
     </div>
 
 
@@ -357,14 +357,14 @@ ul.ticks li.no{color:var(--muted)}
 
     <div class="card">
       <h3>About</h3>
-      <p>Probie Task Book is a personal training record for probationary firefighters: the standard skill categories, your check-offs, and — with Pro — evaluator sign-offs and a PDF for your training officer.</p>
+      <p>Probie Task Book is a personal training record for probationary firefighters: the standard skill categories, your check-offs, evaluator sign-offs and a PDF for your training officer.</p>
       <p>It is not an official document, does not certify anything, and is not connected to any department, academy, or standards body. Your department's own task book always wins.</p>
       <p><b>Privacy:</b> everything stays on this device. No account, no analytics, no internet permission — the app cannot send your record anywhere. Exports and backups are files you create and share yourself.</p>
     </div>
 
     <div class="card">
       <h3>Danger zone</h3>
-      <p>Erase the whole book on this phone — every check-off, sign-off and custom entry. Pro stays unlocked. There is no undo.</p>
+      <p>Erase the whole book on this phone — every check-off, sign-off and custom entry. There is no undo.</p>
       <button class="btn danger block" data-act="erase-open">Erase my task book</button>
     </div>
   </section>
@@ -377,17 +377,17 @@ ul.ticks li.no{color:var(--muted)}
       <h3>The book</h3>
       <p>The Book tab lists the standard skill categories — PPE &amp; SCBA, Hose &amp; Appliances, Ground Ladders, Ventilation, Search &amp; Rescue, Tools &amp; Forcible Entry, EMS Assists, Apparatus &amp; Equipment, and Fireground Basics. Skill names are generic descriptions of the task, written for this app; your department's own task book defines what "done" means for each one.</p>
       <h3>Checking a skill off</h3>
-      <p>Tap the square beside a skill after you have actually performed it to your evaluator's standard. Tap again to undo. Checking skills off is free, forever, with no limit.</p>
-      <h3>Sign-offs (Pro)</h3>
+      <p>Tap the square beside a skill after you have actually performed it to your evaluator's standard. Tap again to undo. Checking skills off has no limit.</p>
+      <h3>Sign-offs</h3>
       <p>A sign-off is your evaluator's mark on a skill: their name or initials and the date, recorded on the skill itself. Tap <b>Sign off</b> on any skill, hand the phone over, and they fill in two fields. A signed skill shows who signed it and when. You can edit or remove a sign-off at any time — it is your record.</p>
-      <h3>Custom tasks &amp; categories (Pro)</h3>
-      <p>Departments all add their own requirements. Pro lets you add your own tasks inside any category, and whole custom categories of your own, alongside the standard book. Custom entries work exactly like standard ones — check-offs and sign-offs included. Custom tasks and categories can be deleted; standard ones cannot.</p>
+      <h3>Custom tasks &amp; categories</h3>
+      <p>Departments all add their own requirements. You can add your own tasks inside any category, and whole custom categories of your own, alongside the standard book. Custom entries work exactly like standard ones — check-offs and sign-offs included. Custom tasks and categories can be deleted; standard ones cannot.</p>
       <h3>Progress</h3>
       <p>The Progress tab totals the whole book and breaks it down by category, so you and your officer can see what is left at a glance.</p>
-      <h3>PDF export (Pro)</h3>
+      <h3>PDF export</h3>
       <p>Progress → <b>Export PDF</b> builds a clean document of the entire book — categories, skills, check-offs, and sign-offs with dates and initials — saved to the app's downloads folder on the phone, ready to hand to your training officer.</p>
-      <h3>Pro</h3>
-      <p>Pro is a single one-time unlock. There is no subscription and nothing renews. Buy it once on the Pro screen and it stays on permanently on this device; restoring purchases brings it back, and More shows it honestly as <b>"Pro — purchased"</b>.</p>
+      <h3>Full edition</h3>
+      <p>Probie Task Book is a paid app, bought once at download for $0.99. Every feature is included from the first open — sign-offs, custom tasks and categories, and PDF export. There are no in-app purchases, no subscription and nothing renews.</p>
       <h3>Backup &amp; restore</h3>
       <p>More → <b>Back up my book</b> saves the whole book as one small file. Keep it somewhere safe. <b>Restore a backup</b> replaces the book on this phone with the file's contents — check-offs, sign-offs and custom entries all travel inside it.</p>
       <h3>Your data</h3>
@@ -464,9 +464,9 @@ ul.ticks li.no{color:var(--muted)}
 "use strict";
 /* =====================================================================
    Probie Task Book — single-file app.
-   State in localStorage (probietaskbook_v1). Entitlements in their own
-   key (probietaskbook_pro purchase): the purchase entitlement beside
-   the book state, restored through the store, and shown honestly in More.
+   State in localStorage (probietaskbook_v1). UNLOCKED full edition:
+   paid-upfront build — entitlement pinned true, no IAP exists in
+   this app, and everything is included from the first open.
    ===================================================================== */
 const LS = 'probietaskbook_v1', LSPRO = 'probietaskbook_pro';
 /* ---------- seed book ----------
@@ -752,7 +752,7 @@ function renderCat(catId){
         ? '<div class="sk-sign">Signed — ' + esc(s.sign.by) + ' · ' + esc(fmtDate(s.sign.date)) + (s.sign.note ? ' · ' + esc(s.sign.note) : '') + '</div>'
         : '<div class="sk-sign none">Not signed off</div>')
     + '<div class="sk-acts">'
-    + '<button class="btn small" data-act="sign-open" data-cat="' + esc(c.id) + '" data-skill="' + esc(s.id) + '">' + (s.sign ? 'Edit sign-off' : 'Sign off') + (isPro ? '' : ' · PRO') + '</button>'
+    + '<button class="btn small" data-act="sign-open" data-cat="' + esc(c.id) + '" data-skill="' + esc(s.id) + '">' + (s.sign ? 'Edit sign-off' : 'Sign off') + '' + '</button>'
     + (s.custom ? '<button class="btn small ghost" data-act="task-edit" data-cat="' + esc(c.id) + '" data-skill="' + esc(s.id) + '">Edit task</button>' : '')
     + '</div></div></div>'
   ).join('') : '<div class="card"><p>No tasks in this category yet. Add your first one below.</p></div>';
@@ -774,32 +774,20 @@ function renderProgress(){
 }
 function renderPro(){
   const body = document.getElementById('pro-body');
-  if(isPro){
-    body.innerHTML = '<div class="hero"><div class="kick">Pro</div>'
-      + '<h1 style="font-size:25px">Pro is on.</h1>'
-      + '<p>This device has Pro by purchase — sign-offs, custom tasks and categories, and PDF export are all yours.'
-      + '</p><p>One payment. No subscription. Yours for good.</p></div>';
-    return;
-  }
-  body.innerHTML = '<div class="hero"><div class="kick">Probie Task Book Pro</div>'
-    + '<h1 style="font-size:25px">Every skill, signed off.</h1>'
-    + '<p>Turn the check-off book into the signed record your training officer actually wants to see.</p>'
+  body.innerHTML = '<div class="hero"><div class="kick">Full edition</div>'
+    + '<h1 style="font-size:25px">Everything is included.</h1>'
+    + '<p>Probie Task Book is a paid app, bought once at download — sign-offs, custom tasks and categories, and PDF export are all yours from the first open.'
+    + '</p><p>No in-app purchases. No subscription. Nothing held back.</p>'
     + '<ul class="ticks">'
     + '<li>Evaluator sign-offs with date &amp; initials</li>'
     + '<li>Unlimited custom tasks and categories</li>'
     + '<li>PDF export for your training officer</li>'
     + '<li>Back up &amp; restore your whole book</li>'
-    + '</ul>'
-    + '<p class="price-line">$0.99 <small>· ONE TIME</small></p>'
-    + '<button class="btn primary block" data-act="buy" id="buy-btn">Unlock Pro — $0.99</button>'
-    + '<p style="text-align:center; color:var(--muted); font-size:13px; margin:10px 0 0">One payment. No subscription. Yours for good.<br>No ads. No account.</p>'
-    + '<button class="btn ghost block" data-act="restore" style="margin-top:6px">Restore a previous purchase</button>'
-    + '<p class="status-line" id="buy-status"></p></div>';
+    + '</ul></div>';
 }
 function renderMore(){
-  document.getElementById('more-plan').textContent = isPro ? 'Pro' : 'Free';
-  document.getElementById('more-prostate').textContent =
-    purchaseOwned() ? 'Pro — purchased' : (isPro ? 'Pro' : 'Free');
+  document.getElementById('more-plan').textContent = 'Full edition';
+  document.getElementById('more-prostate').textContent = 'Everything included';
   document.getElementById('theme-toggle').checked = S.theme === 'light';
 }
 
@@ -899,44 +887,16 @@ function needPro(){
   push('pro', null, label);
 }
 /* ---------- entitlements: purchase ---------- */
-function purchaseOwned(){ try{ return localStorage.getItem(LSPRO) === '1'; }catch(e){ return false; } }
+function purchaseOwned(){ return true; } /* UNLOCKED full edition: paid-upfront build, entitlement pinned — no IAP exists in this app */
 function refreshPro(){
-  isPro = purchaseOwned();
+  isPro = true;
 }
-/* ---------- billing (shell BillingBridge, product pro_unlock) ---------- */
-function buyPro(){
-  const st = document.getElementById('buy-status');
-  if(window.BillingBridge && BillingBridge.buy){
-    if(st){ st.className = 'status-line'; st.textContent = 'Opening the App Store…'; }
-    BillingBridge.buy();
-  } else if(st){
-    st.className = 'status-line err';
-    st.textContent = 'Purchases run through the App Store in the installed app.';
-  }
-}
-function restorePro(){
-  const st = document.getElementById('buy-status');
-  if(window.BillingBridge && BillingBridge.restore){
-    if(st){ st.className = 'status-line'; st.textContent = 'Checking the App Store for your purchase…'; }
-    BillingBridge.restore();
-  } else if(st){
-    st.className = 'status-line err';
-    st.textContent = 'Purchase restore runs through the App Store in the installed app.';
-  }
-}
-window.__onBilling = function(b){
-  try{
-    if(typeof b === 'string') b = JSON.parse(b);
-    if(b && b.owned){ try{ localStorage.setItem(LSPRO, '1'); }catch(e){} }
-    refreshPro();
-    if(stack.length && stack[stack.length-1].view === 'pro') renderPro();
-    if(!stack.length && curTab === 'more') renderMore();
-    if(!stack.length && curTab === 'home') renderHome();
-  }catch(e){}
-};
-window.__onNativeResume = function(){ /* state is localStorage-backed; billing pushes its own updates */ };
-try{ if(window.BillingBridge && BillingBridge.getState) window.__onBilling(BillingBridge.getState()); }catch(e){}
-
+/* ---------- billing (removed in full edition) ---------- */
+/* UNLOCKED full edition: buy/restore and the purchase path do not exist in this build. */
+function buyPro(){}
+function restorePro(){}
+window.__onBilling = function(b){ /* UNLOCKED full edition: no IAP; billing callbacks are inert. */ };
+window.__onNativeResume = function(){ /* state is localStorage-backed */ };
 /* ---------- PDF export (hand-built, xref-correct) ---------- */
 function pdfEscape(t){ return String(t).replace(/\\/g,'\\\\').replace(/\(/g,'\\(').replace(/\)/g,'\\)')
   .replace(/\u2019/g,"'").replace(/\u2014/g,'-').replace(/\u00B7/g,'-').replace(/[^\x20-\x7E]/g,'-'); }
@@ -1028,7 +988,7 @@ function doRestore(text){
 /* ---------- theme / erase ---------- */
 function applyTheme(){ document.documentElement.setAttribute('data-theme', S.theme === 'light' ? 'light' : 'dark'); }
 function eraseAll(){
-  askConfirm('Erase the whole book?', 'Every check-off, sign-off and custom entry on this phone is removed and the standard book comes back empty. Pro stays unlocked. There is no undo.', () => {
+  askConfirm('Erase the whole book?', 'Every check-off, sign-off and custom entry on this phone is removed and the standard book comes back empty. There is no undo.', () => {
     const theme = S.theme;
     S = seedState(); S.theme = theme;
     save(); stack = []; curTab = 'home'; render();
@@ -1065,8 +1025,6 @@ document.addEventListener('click', e => {
     case 'cat-save': saveCat(); break;
     case 'cat-delete': deleteCat(curCatId); break;
     case 'export-pdf': if(isPro) exportPdf(); else needPro(); break;
-    case 'buy': buyPro(); break;
-    case 'restore': restorePro(); break;
     case 'backup-export': exportBackup(); break;
     case 'backup-import': document.getElementById('restore-file').click(); break;
     case 'erase-open': eraseAll(); break;

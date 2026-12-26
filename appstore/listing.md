@@ -1,13 +1,13 @@
-# Probie Task Book — App Store Connect listing pack (PREPARED, not submitted)
+# Probie Task Book — App Store Connect listing pack (paid-upfront copy, 2026-12-26)
 
 Copy mirrors the Google Play listing for the same app (source:
 `/home/hatch/workspace/google-play-apps/probie-task-book/release/listing/listing-text.md`),
-with store wording adapted for the App Store. Pricing parity verified
-2026-12-14 from the shipped core + BUILD-RECORD.md: FREE (the full
-standard book — all 9 categories, 57 skills, check-offs, progress by
-category; the book itself is never paywalled) + $0.99 `pro_unlock` IAP
-(evaluator sign-offs, unlimited custom tasks and custom categories,
-PDF export), one time, no subscription.
+with store wording adapted for the App Store. Pricing verified
+2026-12-26 from the shipped UNLOCKED core: $0.99 PAID-UPFRONT —
+every feature included (all 9 categories, 57 skills, check-offs,
+progress by category, evaluator sign-offs, unlimited custom tasks
+and custom categories, PDF export, backup & restore).
+NO in-app purchases.
 
 ## Identity
 - **Name:** `Probie Task Book: Skills Log` (28 — exact Play title parity)
@@ -15,7 +15,7 @@ PDF export), one time, no subscription.
 - **Bundle ID:** com.mergifystudios.probietaskbook
 - **SKU:** probietaskbook-ios
 - **Categories:** Education (primary) — Play: Education
-- **Price:** Free app + one $0.99 non-consumable IAP `pro_unlock` (StoreKit product `probietaskbook_pro_unlock`, submitted with the version; paywall screenshot in the review pack). No subscriptions.
+- **Price:** $0.99 paid download. No IAP, no subscriptions, no ads.
 - **Age rating:** expected 4+ (questionnaire at submission; no objectionable content).
 
 ## Promotional text (170 chars)
@@ -29,18 +29,19 @@ Probie Task Book carries the standard Firefighter I & II skill categories in one
 HOW IT WORKS
 1. Open a category and work the drill ground.
 2. Tap the checkbox when you have performed the skill.
-3. With Pro, hand the phone to your evaluator — they sign the skill off with their name or initials and the date, right on the skill.
+3. Hand the phone to your evaluator — they sign the skill off with their name or initials and the date, right on the skill.
 4. Watch every category fill on the Progress screen.
-5. Export a clean PDF of the whole book for your training officer (Pro).
+5. Export a clean PDF of the whole book for your training officer.
 
-FREE, FOREVER
-The full standard book — every category, every skill, check-offs, and progress by category. No cap on checking skills off, no trial clock.
-
-PRO — ONE-TIME $0.99 UNLOCK
+EVERYTHING INCLUDED
+• The full standard book — every category, every skill, check-offs, and progress by category. No cap on checking skills off.
 • Evaluator sign-offs with date & initials on every skill
 • Your own custom tasks and custom categories, for your department's extra requirements
 • PDF export of the finished book for your training officer
-One payment. No subscription. Yours for good.
+• Backup & restore of the whole book as a file you own
+
+ONE PRICE, EVERYTHING INCLUDED
+Probie Task Book is a paid app, bought once at download for $0.99. Every feature is unlocked from the first open. There are no in-app purchases, no subscription, and no features held back behind a second paywall. What you buy is the whole app.
 
 PRIVATE BY DESIGN
 Everything stays on your phone. The app has no account and no analytics — there is nowhere for your record to go. Exports and backups are files you create and share yourself.
@@ -66,10 +67,10 @@ at submission.
 
 ## App Review Information
 - **Sign-in required:** No.
-- **Notes:** see the app's BUILD-RECORD-IOS.md for the bridge surface and
-  the iOS cuts applied to the core (promo-code entry removed on iOS per
-  the fleet ruling; the standard book is never paywalled; Pro is the
-  $0.99 non-consumable `pro_unlock`). Honesty discipline: the app is a
+- **Notes:** Paid-upfront build — no paywall, no IAP, nothing held back;
+  every feature is unlocked. See the app's BUILD-RECORD-IOS.md for the
+  bridge surface and the iOS cuts applied to the core (promo-code entry
+  removed on iOS per the fleet ruling). Honesty discipline: the app is a
   personal record, not an official document; it does not certify
   anything and is not connected to any department, academy, or
   standards body — carried verbatim in-app and in the listing.
